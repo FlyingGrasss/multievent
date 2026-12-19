@@ -9,5 +9,6 @@ onlyBuiltDependencies:
   - sharp
   - unrs-resolver
 overrides:
+  cross-spawn@>=7.0.0 <7.1.1: 7.1.1
   '@types/pg': 8.23.1
   deepmerge-ts: 8.0.2
